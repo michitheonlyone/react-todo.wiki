@@ -9,7 +9,7 @@ Reference [https://create-react-app.dev/docs/](https://create-react-app.dev/docs
 Delete unused/ unwanted files:
 app.css, logos, comments in index.html and other unnecessary files
 
-2. Import Bootsrap and Sass-Node
+2. Import Bootsrap and Node-Sass
 `yarn add bootstrap`
 `yarn add node-sass`
 _it might having problems with versions use @4.14.1_
